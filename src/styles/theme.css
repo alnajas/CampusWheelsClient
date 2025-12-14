@@ -1,0 +1,107 @@
+/* ---------------------------------------------- */
+/*  LIGHT THEME (Default)                         */
+/* ---------------------------------------------- */
+:root {
+  /* PRIMARY (Teal Family) */
+  --primary: #0d9488;
+  --primary-dark: #0f766e;
+  --primary-darker: #115e59;
+  --primary-light: #ccfbf1;
+  --primary-deep: #134e4a;
+
+  /* SECONDARY (Blue Family) */
+  --secondary: #1e3a8a;
+  --secondary-mid: #1e40af;
+  --secondary-bright: #1d4ed8;
+
+  /* ACCENT (Yellow Family) */
+  --accent: #a16207;
+  --accent-dark: #854d0e;
+
+  /* GRAYS / NEUTRALS */
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-400: #9ca3af;
+  --gray-500: #6b7280;
+  --gray-600: #4b5563;
+  --gray-700: #374151;
+  --gray-800: #1f2937;
+  --gray-900: #111827;
+
+  /* SPECIAL EFFECTS */
+  --glow-teal: rgba(45, 212, 191, 0.3);
+  --white-glass: rgba(255, 255, 255, 0.8);
+
+  /* LIQUID ETHER COLORS */
+  --liquid-indigo: #200ea6ff;
+  --liquid-purple: #621387ff;
+  --liquid-aqua: #09727dff;
+
+  /* Base UI */
+ --bg: rgba(255, 255, 255, 0); /* transparent */
+
+  --bg-card: #ffffff;
+  --text: var(--gray-800);
+  --text-muted: var(--gray-600);
+  --border: var(--gray-200);
+}
+
+/* ---------------------------------------------- */
+/*  DARK THEME                                     */
+/* ---------------------------------------------- */
+.dark {
+  /* PRIMARY (Tinted for Dark UI) */
+  --primary: #14b8a6; /* brighter teal */
+  --primary-dark: #0d9488;
+  --primary-light: #115e59;
+  --primary-deep: #0f5c54;
+
+  /* SECONDARY (Blues Adjusted for Dark) */
+  --secondary: #93c5fd;       /* soft blue */
+  --secondary-mid: #60a5fa;
+  --secondary-bright: #3b82f6;
+
+  /* ACCENT */
+  --accent: #fbbf24;          /* brighter golden */
+  --accent-dark: #d97706;
+
+  /* GRAYS / DARK NEUTRALS */
+  --gray-50: #111827;
+  --gray-100: #1f2937;
+  --gray-200: #374151;
+  --gray-400: #9ca3af;
+  --gray-500: #d1d5db;
+  --gray-600: #e5e7eb;
+  --gray-700: #f3f4f6;
+  --gray-800: #f9fafb;
+  --gray-900: #ffffff;
+
+  /* SPECIAL EFFECTS */
+  --glow-teal: rgba(45, 212, 191, 0.45);
+  --white-glass: rgba(255,255,255,0.05);
+
+  /* Base UI */
+  --bg: #0b0f19;        /* near-black navy */
+  --bg-card: #1a2234;   /* smooth dark blue */
+  --text: #ffffff;
+  --text-muted: #d1d5db;
+  --border: #2d3748;
+}
+
+/* --- OPTIONAL UTILITY CLASSES --- */
+
+.bg-primary { background-color: var(--primary); }
+.text-primary { color: var(--primary); }
+
+.bg-secondary { background-color: var(--secondary); }
+.text-secondary { color: var(--secondary); }
+
+.bg-accent { background-color: var(--accent); }
+.text-accent { color: var(--accent); }
+
+.bg-base { background: var(--bg); }
+.bg-card { background: var(--bg-card); }
+.text-base { color: var(--text); }
+.text-muted { color: var(--text-muted); }
+.border-base { border-color: var(--border); }
